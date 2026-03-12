@@ -150,6 +150,9 @@ export default function Home() {
             <a href="#meter" style={{ background: '#D4AF3720', border: '1px solid #D4AF3740', color: '#D4AF37', padding: '14px 28px', borderRadius: 8, fontFamily: 'Syne', fontWeight: 700, fontSize: 15, textDecoration: 'none', display: 'inline-block' }}>
               Bukele Meter ⚡
             </a>
+            <a href="/meme" style={{ background: '#22c55e20', border: '1px solid #22c55e40', color: '#22c55e', padding: '14px 28px', borderRadius: 8, fontFamily: 'Syne', fontWeight: 700, fontSize: 15, textDecoration: 'none', display: 'inline-block' }}>
+              🔥 Meme Generator
+            </a>
           </div>
         </div>
       </section>
@@ -406,6 +409,11 @@ export default function Home() {
       <footer style={{ padding: '40px 24px', borderTop: '1px solid #1a1a1a', textAlign: 'center' }}>
         <div style={{ fontFamily: 'Syne', fontWeight: 800, fontSize: 20, color: '#D4AF37', marginBottom: 8 }}>BALENBUKELE.COM</div>
         <p style={{ color: '#555', fontSize: 13, marginBottom: 16 }}>Fan movement · Not affiliated with Balen Shah or any political party · Results over red tape</p>
+        <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 16 }}>
+          <a href="/meme" style={{ background: '#22c55e20', border: '1px solid #22c55e40', color: '#22c55e', padding: '8px 20px', borderRadius: 999, fontFamily: 'Syne', fontWeight: 700, fontSize: 13, textDecoration: 'none' }}>🔥 Meme Generator</a>
+          <a href="#meter" style={{ color: '#D4AF37', fontSize: 13, textDecoration: 'none' }}>Bukele Meter</a>
+          <a href="#petition" style={{ color: '#C41E3A', fontSize: 13, textDecoration: 'none' }}>Sign Petition</a>
+        </div>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
           {['@BalenBukele', '#NepalsBukele', '#BukeleModeNepal', '#CleanNepal2026', '#HimalayanBukele'].map(tag => (
             <span key={tag} style={{ fontSize: 12, color: '#444' }}>{tag}</span>
